@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.py[cod]
+Week 9/ckpts/
+Week 9/data/
